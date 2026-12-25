@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "hub_repository": "TheVortexProject/goatnet-research-0.1.0-perch2",
+  "hub_commit": "e9bc75816b069baa7768b635c710d8da1f9a4be7",
+  "verified_bundle_id": "4875c3ab61a1fecedaa0a75451e46b3ec9396ca9abd72567902da6a97f289990",
+  "hub_readme_sha256": "f7b628bf2d11a0478e72ed7b3ee0d2a0119e3cfc6d6201ea9da687eaa538fcf6",
+  "verification": "citation/card/full-file mirror verified against Hugging Face Hub"
+}
